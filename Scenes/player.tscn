@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://dgl3u337v1ldv"]
+
+[ext_resource type="Script" uid="uid://vkped4sjwlur" path="res://Scripts/player.gd" id="1_v0iea"]
+
+[sub_resource type="Gradient" id="Gradient_f60y1"]
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_v0iea"]
+gradient = SubResource("Gradient_f60y1")
+
+[node name="Player" type="Sprite2D"]
+scale = Vector2(0.390625, 0.40625)
+texture = SubResource("GradientTexture2D_v0iea")
+script = ExtResource("1_v0iea")

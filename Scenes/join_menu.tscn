@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3 uid="uid://cpxaln66dw4g6"]
+
+[ext_resource type="Script" uid="uid://c6ljy784cah8c" path="res://Scripts/JoinMenu.gd" id="1_ejpk1"]
+
+[node name="JoinMenu" type="Node2D"]
+script = ExtResource("1_ejpk1")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="JoinGameButton" type="Button" parent="CanvasLayer"]
+offset_left = 458.0
+offset_top = 268.0
+offset_right = 643.0
+offset_bottom = 330.0
+text = "Join Game"
+
+[node name="HostGameButton" type="Button" parent="CanvasLayer"]
+offset_left = 459.0
+offset_top = 340.0
+offset_right = 643.0
+offset_bottom = 403.0
+text = "Host Game"
+
+[node name="ServerIPAddress" type="TextEdit" parent="CanvasLayer"]
+offset_left = 450.0
+offset_top = 191.0
+offset_right = 649.0
+offset_bottom = 233.0
+text = "127.0.0.1"
+placeholder_text = "Server IP Address"
